@@ -1,0 +1,16 @@
+My_Love_Proposal/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── images/
+│   ├── renny1.jpg
+│   ├── renny2.jpg
+│   ├── us1.jpg
+│   └── us2.jpg
+│
+├── videos/
+│   ├── memory1.mp4
+│   └── memory2.mp4
+│
